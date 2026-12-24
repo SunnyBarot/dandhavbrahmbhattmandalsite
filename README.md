@@ -28,7 +28,7 @@ The build command generates the OpenNext Worker bundle. Deploy it with:
 npm run deploy
 ```
 
-For a connected Git deployment, use `npm run build:cloudflare` as the build command and `npx wrangler deploy` as the deploy command. The Worker name and its `WORKER_SELF_REFERENCE` binding must match; both are configured as `dandhavbrahmbhattmandalsite` in `wrangler.jsonc`.
+For a connected Git deployment, use `npm run build` as the build command and `npx wrangler deploy` as the deploy command. The Worker name and its `WORKER_SELF_REFERENCE` binding must match; both are configured as `dandhavbrahmbhattmandalsite` in `wrangler.jsonc`.
 
 ## Learn More
 
