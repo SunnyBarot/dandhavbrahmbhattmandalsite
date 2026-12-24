@@ -12,7 +12,7 @@ export default function AboutPage() {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <h1 className="text-3xl font-bold text-gray-900 mb-8">શ્રી દંઢાવ બ્રહ્મભટ્ટ મંડળ સંસ્થા વિષે </h1>
+      <h1 className="text-3xl font-bold text-gray-900 mb-8">શ્રી દંઢાવ બ્રહ્મભટ્ટ મંડળ સંસ્થા વિષે111 </h1>
 
       <div className="grid gap-12 lg:grid-cols-3">
         <div className="lg:col-span-2 space-y-12">
