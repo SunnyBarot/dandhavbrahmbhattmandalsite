@@ -20,6 +20,16 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Deploy on Cloudflare Workers
+
+The build command generates the OpenNext Worker bundle. Deploy it with:
+
+```bash
+npm run deploy
+```
+
+For a connected Git deployment, use `npm run build:cloudflare` as the build command and `npx wrangler deploy` as the deploy command. The Worker name and its `WORKER_SELF_REFERENCE` binding must match; both are configured as `dandhavbrahmbhattmandalsite` in `wrangler.jsonc`.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
